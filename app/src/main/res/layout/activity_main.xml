@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:fitsSystemWindows="true"
+    android:background="#F1F8F5">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="MediCare +"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#16836C"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Your Daily Health Companion"
+        android:textSize="16sp"
+        android:textColor="#666666"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btnAddMedicine"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:backgroundTint="#16836C"
+        android:textColor="#FFFFFF"
+        android:text="+ Add Medicine"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="My Medicines"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#203A34"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="12dp"/>
+
+    <ListView
+        android:id="@+id/medicineList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#CCDCD4"
+        android:dividerHeight="1dp"/>
+
+</LinearLayout>

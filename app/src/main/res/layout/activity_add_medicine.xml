@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="#F1F8F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Medicine"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#16836C"
+            android:layout_marginBottom="25dp"/>
+
+        <EditText
+            android:id="@+id/medicineName"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:hint="Medicine Name"
+            android:textColor="#203A34"
+            android:textColorHint="#657B73"
+            android:inputType="textCapWords"/>
+
+        <EditText
+            android:id="@+id/medicineDose"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:hint="Prescribed Dosage"
+            android:textColor="#203A34"
+            android:textColorHint="#657B73"
+            android:inputType="text"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Reminder Time"
+            android:textSize="18sp"
+            android:textColor="#203A34"
+            android:layout_marginTop="24dp"/>
+
+        <Button
+            android:id="@+id/btnSelectTime"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Select Time"
+            android:backgroundTint="#16836C"
+            android:textColor="#FFFFFF"/>
+
+        <TextView
+            android:id="@+id/selectedTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No time selected"
+            android:textColor="#203A34"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:layout_marginTop="15dp"/>
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Save Medicine"
+            android:backgroundTint="#16836C"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="30dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
